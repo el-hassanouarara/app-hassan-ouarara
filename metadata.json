@@ -1,0 +1,8 @@
+{
+  "name": "Remix مضمار الأصايل",
+  "description": "لعبة سباق خيول عربية أصيلة بنظام الميادين المتعددة وإدارة التحمل والانطلاق.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
